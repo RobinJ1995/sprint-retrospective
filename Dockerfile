@@ -1,4 +1,4 @@
-FROM node:18 AS build
+FROM node:24 AS build
 ARG API_ENDPOINT=https://api.sprintretro.app
 
 WORKDIR /app
